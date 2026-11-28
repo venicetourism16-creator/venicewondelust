@@ -31,7 +31,7 @@ export default async function RootLayout({
 
   return (
     <html lang="ar" dir="rtl" className={ibmPlexSansArabic.variable}>
-      <body className="flex min-h-screen flex-col bg-ivory font-sans">
+      <body className="flex min-h-screen flex-col font-sans">
         <SiteChrome governorates={governorates.map(({ name_ar, slug }) => ({ name_ar, slug }))}>
           {children}
         </SiteChrome>

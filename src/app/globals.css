@@ -16,8 +16,30 @@
   }
 
   body {
-    @apply bg-ivory text-obsidian font-sans antialiased;
+    @apply text-obsidian font-sans antialiased;
+    position: relative;
+    isolation: isolate;
+    background-color: transparent;
     font-feature-settings: "kern" 1;
+  }
+
+  body::before,
+  body::after {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    content: "";
+  }
+
+  body::before {
+    z-index: -2;
+    background: url("/screan.gif") center / cover no-repeat;
+  }
+
+  body::after {
+    z-index: -1;
+    background: rgb(255 255 255 / 28%);
+    backdrop-filter: blur(3px);
   }
 
   ::selection {
@@ -100,6 +122,11 @@
 
   body {
     background: #ffffff;
+  }
+
+  body::before,
+  body::after {
+    display: none;
   }
 }
 
