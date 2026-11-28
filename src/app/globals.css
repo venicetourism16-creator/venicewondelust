@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-obsidian: #0b0b0d;
+    --brand-charcoal: #141417;
+    --brand-ivory: #faf9f6;
+    --brand-gold: #c89b3c;
+    --brand-crimson: #c81e1e;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ivory text-obsidian font-sans antialiased;
+    font-feature-settings: "kern" 1;
+  }
+
+  ::selection {
+    background-color: #c89b3c;
+    color: #0b0b0d;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c89b3c;
+    outline-offset: 2px;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply font-sans;
+  }
+
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-medium text-obsidian/80;
+  }
+
+  .field-input {
+    @apply w-full rounded-lg border border-obsidian/15 bg-white px-3.5 py-2.5 text-sm text-obsidian outline-none transition placeholder:text-obsidian/35 focus:border-gold focus:ring-2 focus:ring-gold/25;
+  }
+
+  .field-select {
+    @apply field-input appearance-none bg-[length:14px] bg-[left_0.9rem_center] bg-no-repeat pl-9;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B0B0D' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-crimson px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-crimson-dark disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-obsidian px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-charcoal disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-obsidian/20 px-5 py-2.5 text-sm font-semibold text-obsidian transition hover:border-obsidian hover:bg-obsidian hover:text-white disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gold px-5 py-2.5 text-sm font-semibold text-obsidian transition hover:bg-gold-deep hover:text-white disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.28em] text-gold;
+  }
+
+  .card-surface {
+    @apply rounded-xl border border-obsidian/10 bg-white shadow-card;
+  }
+
+  .price-figure {
+    @apply tabular-nums;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
