@@ -19,7 +19,7 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ["var(--font-ibm-plex-arabic)", "system-ui", "sans-serif"],
+        sans: ["Cairo", "system-ui", "sans-serif"],
       },
       maxWidth: {
         page: "1240px",

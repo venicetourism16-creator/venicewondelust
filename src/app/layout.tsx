@@ -1,15 +1,7 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Sans_Arabic } from "next/font/google";
 import "./globals.css";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { getGovernorates } from "@/lib/data";
-
-const ibmPlexSansArabic = IBM_Plex_Sans_Arabic({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-ibm-plex-arabic",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: {
@@ -30,7 +22,7 @@ export default async function RootLayout({
   const governorates = await getGovernorates();
 
   return (
-    <html lang="ar" dir="rtl" className={ibmPlexSansArabic.variable}>
+    <html lang="ar" dir="rtl">
       <body className="flex min-h-screen flex-col font-sans">
         <SiteChrome governorates={governorates.map(({ name_ar, slug }) => ({ name_ar, slug }))}>
           {children}

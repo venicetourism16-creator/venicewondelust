@@ -45,7 +45,7 @@ export function SearchBar({ governorates }: SearchBarProps) {
   return (
     <form
       onSubmit={handleSubmit}
-      className="grid gap-4 rounded-xl border border-white/10 bg-white p-5 shadow-panel md:grid-cols-[1.2fr_1.2fr_1fr_auto] md:items-end md:p-6"
+      className="grid gap-3 rounded-xl border border-white/10 bg-white p-4 shadow-panel sm:grid-cols-2 sm:gap-4 sm:p-5 md:grid-cols-[1.2fr_1.2fr_1fr_auto] md:items-end md:p-6"
     >
       <div>
         <label htmlFor="search-governorate" className="field-label">

@@ -39,24 +39,24 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-obsidian text-white">
+      <section className="home-hero relative overflow-hidden bg-obsidian text-white">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_15%_10%,rgba(200,155,60,0.18),transparent_45%),radial-gradient(circle_at_85%_75%,rgba(200,30,30,0.14),transparent_50%)]" />
         <div className="pointer-events-none absolute inset-0 opacity-[0.07] [background-image:linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] [background-size:64px_64px]" />
 
-        <div className="page-shell relative pb-16 pt-16 sm:pt-24">
+        <div className="page-shell relative w-full py-5 sm:py-7 lg:py-12">
           <div className="max-w-3xl">
             <span className="eyebrow">من البحر إلى النيل</span>
-            <h1 className="mt-5 text-balance text-4xl font-bold leading-[1.25] sm:text-5xl sm:leading-[1.2]">
+            <h1 className="mt-3 text-balance text-3xl font-bold leading-[1.25] sm:mt-4 sm:text-4xl sm:leading-[1.2] lg:text-5xl">
               اكتشف مصر كما لم ترها،
               <span className="text-gold"> واحجز بعربون واضح</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-8 text-white/60">
+            <p className="mt-4 max-w-2xl text-sm leading-7 text-white/60 sm:text-base sm:leading-8">
               فنادق ومنتجعات وبرامج سياحية في ست محافظات مصرية. أسعار معلنة، وقيمة عربون محددة
               قبل الحجز، وتأكيد بعد مراجعة إيصال التحويل.
             </p>
           </div>
 
-          <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-xs font-medium text-white/55">
+          <div className="mt-5 hidden flex-wrap items-center gap-x-8 gap-y-3 text-xs font-medium text-white/55 md:flex">
             <span className="inline-flex items-center gap-2">
               <ShieldCheck size={15} className="text-gold" />
               بيانات تحويل موثقة من لوحة الإدارة
@@ -71,7 +71,7 @@ export default async function HomePage() {
             </span>
           </div>
 
-          <div className="mt-12">
+          <div className="mt-5 sm:mt-7 lg:mt-10">
             <SearchBar governorates={governorates} />
           </div>
         </div>

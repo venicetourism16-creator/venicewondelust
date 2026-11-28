@@ -36,8 +36,8 @@ export function Navbar({ governorates }: NavbarProps) {
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-obsidian/95 backdrop-blur">
-      <div className="page-shell flex h-20 items-center justify-between gap-6">
-        <Logo size={44} />
+      <div className="page-shell flex h-16 items-center justify-between gap-4 lg:h-20 lg:gap-6">
+        <Logo size={40} />
 
         <nav className="hidden items-center gap-8 lg:flex">
           {primaryLinks.map((link) => (
@@ -107,7 +107,7 @@ export function Navbar({ governorates }: NavbarProps) {
         <button
           type="button"
           onClick={() => setMobileOpen((current) => !current)}
-          className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 text-white lg:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 text-white lg:hidden"
           aria-label="القائمة"
           aria-expanded={mobileOpen}
         >

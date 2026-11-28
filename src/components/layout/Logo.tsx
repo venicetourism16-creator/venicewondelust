@@ -10,7 +10,7 @@ type LogoProps = {
 
 export function Logo({ size = 44, withWordmark = true, href = "/", tone = "dark" }: LogoProps) {
   const content = (
-    <span className="flex items-center gap-3">
+    <span className="flex items-center gap-2 sm:gap-3">
       <span
         className="relative block shrink-0 overflow-hidden rounded-full ring-1 ring-gold/50"
         style={{ width: size, height: size }}
@@ -27,13 +27,13 @@ export function Logo({ size = 44, withWordmark = true, href = "/", tone = "dark"
       {withWordmark ? (
         <span className="flex flex-col leading-none">
           <span
-            className={`text-[15px] font-semibold uppercase tracking-[0.22em] ${
+            className={`text-[12px] font-semibold uppercase tracking-[0.12em] sm:text-[15px] sm:tracking-[0.22em] ${
               tone === "dark" ? "text-white" : "text-obsidian"
             }`}
           >
             venicewondelust
           </span>
-          <span className="mt-1 text-[10px] font-medium tracking-[0.3em] text-gold">
+          <span className="mt-1 hidden text-[10px] font-medium tracking-[0.3em] text-gold sm:block">
             رحلات وفنادق مصر
           </span>
         </span>
