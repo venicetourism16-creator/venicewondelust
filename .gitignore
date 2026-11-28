@@ -12,3 +12,6 @@ next-env.d.ts
 Thumbs.db
 supabase/.branches
 supabase/.temp
+
+.vercel
+.env*
